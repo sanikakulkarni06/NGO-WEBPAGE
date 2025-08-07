@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Venkateshwar NGO for Orphans</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="https://i.pinimg.com/736x/99/78/d3/9978d3d0c0aa316f5f3c5272f1457a70.jpg" alt="Venkateshwar NGO Logo">
+      <span class="ngo-name">Venkateshwar NGO for Orphans</span>
+    </div>
+    <nav class="nav-links" id="navLinks">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#volunteer">Volunteer</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#" class="donate-btn">Donate Now</a></li>
+      </ul>
+    </nav>
+    <div class="menu-icon" onclick="toggleMenu()">☰</div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>Helping Orphans, Creating Futures</h1>
+      <p>Together, we can give every child the love and care they deserve.</p>
+      <a href="#volunteer" class="hero-btn">Become a Volunteer</a>
+    </div>
+  </section>
+
+  <!-- About Us -->
+  <section class="about" id="about">
+    <div class="container">
+      <h2>About Us</h2>
+      <p>
+        Venkateshwar NGO is dedicated to supporting and uplifting orphaned children through education, healthcare, and emotional support. 
+        Since our founding, we have provided safe shelter, quality learning, and loving care to hundreds of children across the region.
+      </p>
+    </div>
+  </section>
+
+  <!-- Volunteer Form -->
+  <section class="volunteer" id="volunteer">
+    <div class="container">
+      <h2>Volunteer With Us</h2>
+      <p>Join our mission and make a difference in a child's life.</p>
+      <form class="volunteer-form">
+        <input type="text" name="name" placeholder="Your Full Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <input type="tel" name="phone" placeholder="Phone Number" required>
+        <textarea name="message" rows="4" placeholder="Why do you want to volunteer?" required></textarea>
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <p>&copy; 2025 Venkateshwar NGO for Orphans. All rights reserved.</p>
+      <p>Email: contact@venkateshwarngo.org | Phone: +91 98765 43210</p>
+    </div>
+  </footer>
+
+  <!-- Mobile Menu Toggle Script -->
+  <script>
+    function toggleMenu() {
+      document.getElementById("navLinks").classList.toggle("active");
+    }
+  </script>
+</body>
+</html>
